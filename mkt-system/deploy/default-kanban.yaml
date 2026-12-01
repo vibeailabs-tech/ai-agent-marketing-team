@@ -1,0 +1,12 @@
+# Merge vào ~/.hermes/config.yaml của profile default. Giữ model và provider đang chạy.
+kanban:
+  review_dispatch: false
+  dispatch_in_gateway: true
+  dispatch_profiles:
+    - mkt-check
+    - mkt-content
+    - mkt-paid
+    - mkt-email
+    - mkt-seo
+    - mkt-outbound
+  default_workdir: /srv/hermes/mkt/campaigns

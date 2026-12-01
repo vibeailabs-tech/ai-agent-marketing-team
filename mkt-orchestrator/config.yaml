@@ -1,0 +1,22 @@
+# Model điền trên VPS: hermes -p mkt-orchestrator model
+
+platform_toolsets:
+  telegram:
+    - kanban
+    - clarify
+    - memory
+    - skills
+
+agent:
+  disabled_toolsets:
+    - terminal
+    - file
+    - web
+
+skills:
+  write_approval: true
+
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+  write_approval: true

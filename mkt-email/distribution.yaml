@@ -1,0 +1,4 @@
+name: mkt-email
+version: 0.1.0
+description: "Viết nháp email, không gửi."
+hermes_requires: ">=0.23.0"

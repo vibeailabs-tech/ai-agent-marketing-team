@@ -1,0 +1,33 @@
+# Model điền trên VPS: hermes -p mkt-seo model
+# Không ghim tên model ở đây. hermes profile update giữ file này.
+
+platform_toolsets:
+  cli:
+    - file
+    - terminal
+    - skills
+    - web
+
+agent:
+  disabled_toolsets:
+    - memory
+
+skills:
+  write_approval: true
+  external_dirs:
+    - /srv/hermes/company/shared-skills
+
+memory:
+  memory_enabled: false
+  user_profile_enabled: false
+
+terminal:
+  # Đổi thành local nếu container Docker không thấy /srv/hermes/mkt và thư mục skill.
+  backend: docker
+  cwd: /srv/hermes/mkt/campaigns
+
+approvals:
+  mode: smart
+  timeout: 300
+  cron_mode: deny
+  unattended_mode: deny

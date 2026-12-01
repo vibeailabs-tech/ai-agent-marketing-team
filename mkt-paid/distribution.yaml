@@ -1,0 +1,4 @@
+name: mkt-paid
+version: 0.1.0
+description: "Viết nháp quảng cáo, không chi tiền."
+hermes_requires: ">=0.23.0"

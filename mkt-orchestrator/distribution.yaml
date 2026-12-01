@@ -1,0 +1,14 @@
+name: mkt-orchestrator
+version: 0.1.0
+description: "Điều phối campaign marketing qua Telegram và Kanban."
+hermes_requires: ">=0.23.0"
+env_requires:
+  - name: TELEGRAM_BOT_TOKEN
+    description: "Token bot Telegram của phòng marketing"
+    required: true
+  - name: TELEGRAM_ALLOWED_USERS
+    description: "User id được nhắn bot, cách nhau bởi dấu phẩy"
+    required: true
+  - name: TELEGRAM_HOME_CHANNEL
+    description: "Chat nhận báo card complete và block"
+    required: true

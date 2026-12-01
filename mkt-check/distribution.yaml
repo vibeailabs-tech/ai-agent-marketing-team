@@ -1,0 +1,4 @@
+name: mkt-check
+version: 0.1.0
+description: "Ghi brief, chấm nháp, ghi learning."
+hermes_requires: ">=0.23.0"

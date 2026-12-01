@@ -1,0 +1,4 @@
+name: mkt-seo
+version: 0.1.0
+description: "Viết nháp SEO cho một campaign."
+hermes_requires: ">=0.23.0"

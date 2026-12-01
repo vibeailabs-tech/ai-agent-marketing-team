@@ -1,0 +1,4 @@
+name: mkt-content
+version: 0.1.0
+description: "Viết bài và social cho một campaign."
+hermes_requires: ">=0.23.0"

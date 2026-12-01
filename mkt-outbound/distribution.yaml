@@ -1,0 +1,4 @@
+name: mkt-outbound
+version: 0.1.0
+description: "Viết nháp tin outbound, không gửi."
+hermes_requires: ">=0.23.0"
